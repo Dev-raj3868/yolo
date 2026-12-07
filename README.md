@@ -1,50 +1,50 @@
-# Welcome to your Expo app 👋
+# YOLO Card App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A mobile app prototype named YOLO, with a card-focused interface. The source includes an Expo application entry point and a reusable flip-card component, plus card and banking-related visual assets.
 
-## Get started
+## Features / current contents
 
-1. Install dependencies
+Card-style UI and flip-card interaction; mobile application shell; bundled visual assets. Payment-network and bank images are presentation assets and do not indicate a live banking or payment integration.
 
-   ```bash
-   npm install
-   ```
+## Technology stack
 
-2. Start the app
+React Native, Expo, TypeScript.
 
-   ```bash
-   npx expo start
-   ```
+## Getting started
 
-In the output, you'll find options to open the app in a
+### Prerequisites
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Node.js (use the version compatible with the dependencies in the project manifest)
+- npm
+- Git
+- Expo Go or an Android/iOS development environment, depending on the target platform.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### Install dependencies
 
 ```bash
-npm run reset-project
+git clone https://github.com/Dev-raj3868/yolo.git
+cd yolo
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Start the application
 
-## Learn more
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+For mobile projects, follow the Expo CLI prompts to open the app on a simulator or supported device. Consult [package.json](./package.json) and the app configuration for exact scripts and platform settings.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Configuration and security
 
-## Join the community
+- Store required API keys and service credentials in local environment configuration or a secure deployment secret store.
+- Do not hard-code production secrets in the app bundle.
+- Do not interpret UI demonstrations or bundled logos as evidence of a live payment, banking or booking integration.
 
-Join our community of developers creating universal apps.
+## License
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+All rights are reserved. See [LICENSE](./LICENSE) for viewing and evaluation restrictions.
+
+## Author
+
+**Dev Raj** · [GitHub](https://github.com/Dev-raj3868)
